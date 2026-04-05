@@ -1,0 +1,136 @@
+---
+title: Any%
+author: AmenAnthem
+---
+
+# Route
+split on difficulty (easy) selection
+
+## Mission 1
+- choose Harry
+- equip SMG
+- door left
+- upstairs once, door
+- small corridor, elevator
+- door right
+- reenter door
+- inspect body, leave
+- door end of hallway
+- door left
+- clear room
+- door end of hallway
+- elevator end of hallway
+- left, small corridor
+- equip shotgun
+- elevator in middle, 60 floor
+- clear room
+- left box, door
+- upstairs twice, door
+- end, use crane
+- elevator end of hallway, 58 floor
+- left, door right in corridor
+- talk to person, leave
+- left, elevator, 60 floor
+- door right
+- upstairs once, door
+- middle door
+- use console, leave
+- door left
+- upstairs once, door
+- end, use crane
+- meelee mode partner, kill boss with shotgun
+
+## Mission 2
+- choose Harry
+- equip shotgun
+- clear room
+- door
+- downstairs, door
+- right door
+- downstairs
+- middle door
+- use pc
+- right door
+- check desk, leave same door
+- door straight
+- right door
+- downstairs
+- end of hallway, fight boss
+- continue, door
+- door straight
+- door
+- door
+- left, downstairs
+- right door
+- door end of hallway
+- downstairs, door
+- clear room
+- right, boot
+- clear room
+- meelee mode partner, kill boss with shotgun
+
+## Mission 3
+- left, downstairs
+- door straight
+- door straight
+- door
+- door diagonal
+- door upstairs straight
+- inspect body
+- inspect body again, secret door
+- downstairs door
+- middle room door
+- use terminal, leave
+- left door
+- upstairs door
+- check desk, same door
+- downstairs door
+- middle room door
+- use terminal, leave
+- left door
+- upstairs door
+- left door
+- downstairs door
+- right door
+- door
+- check under poster
+- air duct
+- opposing air duct
+- opposing air duct
+- door
+- door
+- opposing door
+- door
+- opposing door
+- left door
+- door
+- check desk
+- clear room, inspect body of red soldier, leave
+- door
+- right door
+- right door
+- downstairs door
+- right door
+- right door
+- left door
+- left door
+
+## Mission 4
+- choose Harry
+- equip shotgun
+- door end of hallway
+- right door
+- use terminal, leave
+- right door, 2 floor
+- right door
+- use terminal, leave
+- right door, 4 floor
+- right door
+- use terminal, leave
+- right door, 1 floor
+- opposing door
+- straight
+- right door other end of room
+- door
+- door
+- meelee mode partner, kill boss with shotgun
