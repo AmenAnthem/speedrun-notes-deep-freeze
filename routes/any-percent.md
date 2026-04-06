@@ -6,7 +6,7 @@ author: AmenAnthem
 # Route
 split on difficulty (easy) selection
 
-## Mission 1
+## Stage 1: Approaching Fast
 - choose Harry
 - equip SMG
 - door left
@@ -16,11 +16,11 @@ split on difficulty (easy) selection
 - reenter door
 - inspect body, leave
 - door end of hallway
-- door left
+- door right
 - clear room
 - door end of hallway
 - elevator end of hallway
-- left, small corridor
+- left, end of room
 - equip shotgun
 - elevator in middle, 60 floor
 - clear room
@@ -40,11 +40,10 @@ split on difficulty (easy) selection
 - end, use crane
 - meelee mode partner, kill boss with shotgun
 
-## Mission 2
+## Stage 2: Unexpected Turn
 - choose Harry
 - equip shotgun
 - clear room
-- door
 - downstairs, door
 - right door
 - downstairs
@@ -69,15 +68,13 @@ split on difficulty (easy) selection
 - clear room
 - meelee mode partner, kill boss with shotgun
 
-## Mission 3
-- left, downstairs
+## Stage 3: Hide and Seek
 - door straight
 - door straight
 - door
 - door diagonal
 - door upstairs straight
-- inspect body
-- inspect body again, secret door
+- inspect body, secret door
 - downstairs door
 - middle room door
 - use terminal, leave
@@ -115,17 +112,17 @@ split on difficulty (easy) selection
 - left door
 - left door
 
-## Mission 4
+## Stage 4: Color of Revenge
 - choose Harry
 - equip shotgun
 - door end of hallway
 - right door
 - use terminal, leave
 - right door, 2 floor
-- right door
+- left door
 - use terminal, leave
 - right door, 4 floor
-- right door
+- left door
 - use terminal, leave
 - right door, 1 floor
 - opposing door
