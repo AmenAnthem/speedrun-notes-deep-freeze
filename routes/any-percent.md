@@ -20,7 +20,7 @@ split on difficulty (easy) selection
 - clear room
 - door end of hallway
 - elevator end of hallway
-- left, end of room
+- right, end of room
 - equip shotgun
 - elevator in middle, 60 floor
 - clear room
